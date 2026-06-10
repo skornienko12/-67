@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Главная{% endblock %}
+{% block content %}
+<section class="hero">
+    <h1>Веб-приложение для заметок</h1>
+    <p>Создавайте личные заметки после регистрации и входа в аккаунт.</p>
+    <div class="buttons">
+        <a class="btn" href="{{ url_for('register') }}">Создать аккаунт</a>
+        <a class="btn secondary" href="{{ url_for('login') }}">Войти</a>
+    </div>
+</section>
+{% endblock %}
